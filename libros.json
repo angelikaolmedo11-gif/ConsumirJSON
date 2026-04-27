@@ -1,0 +1,22 @@
+{
+  "libros": [
+    {
+      "titulo": "El Quijote",
+      "precio": 19.95,
+      "isbn": "9788491050291",
+      "autor": "Miguel de Cervantes"
+    },
+    {
+      "titulo": "Cien años de soledad",
+      "precio": 14.50,
+      "isbn": "9780307474728",
+      "autor": "Gabriel García Márquez"
+    },
+    {
+      "titulo": "La sombra del viento",
+      "precio": 12.99,
+      "isbn": "9788408172178",
+      "autor": "Carlos Ruiz Zafón"
+    }
+  ]
+}

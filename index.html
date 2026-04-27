@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libros</title>
+</head>
+<body>
+<h1>Lista de libros</h1>
+    <div id="resultado"></div>
+
+    <script>
+        fetch("libros.json")
+            .then(response => response.json())
+            .then(data => {
+                let contenedor = document.getElementById("resultado");
+
+                data.libros.forEach(libro => {
+                    contenedor.innerHTML += `
+                        <p>
+                            <strong>${libro.titulo}</strong><br>
+                            Autor: ${libro.autor}<br>
+                            ISBN: ${libro.isbn}<br>
+                            Precio: ${libro.precio} €
+                        </p>
+                        <hr>
+                    `;
+                });
+            })
+            .catch(error => console.error("Error:", error));
+    </script>
+
+</body>
+</html>
